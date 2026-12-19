@@ -57,7 +57,6 @@ This project is developed as a **group project**. Every member is expected to co
 | B Kushal        | [kushalbanda25](https://github.com/kushalbanda25) |
 | M Neeraj        | [neeraj647](https://github.com/Neeraj647)         |
 
-> Update this table with everyone on the team.
 
 ---
 
