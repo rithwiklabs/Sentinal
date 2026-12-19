@@ -21,7 +21,7 @@ Sentinel is a payment risk intelligence platform that helps teams monitor transa
 
 ## Table of Contents
 
-- [About the Project](about-the-project)
+- [About the Project](#-about-the-project)
 - [Group Project & Team](#-group-project--team)
 - [Project Structure](#-project-structure)
 - [Views / Pages](#-views--pages)
